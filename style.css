@@ -1,0 +1,5 @@
+
+.nameError,.emailError,.phoneError,.passwordError{
+    color: red;
+    display: none;
+}
